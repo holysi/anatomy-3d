@@ -476,3 +476,9 @@ header .hint {
   header h1 { font-size: 13px; }
   .hint { display: none; }
 }
+
+/* ── Part tree ───────────────────────────────────── */
+.list-item { padding-left: calc(8px + var(--depth, 0) * 14px) !important; }
+.li-toggle { display: inline-block; width: 16px; flex: none; text-align: center; color: var(--text-dim); transition: transform 0.15s; }
+.li-toggle.leaf { visibility: hidden; }
+.list-item.open > .li-toggle { transform: rotate(90deg); }

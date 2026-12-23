@@ -70,12 +70,14 @@ def unit(v):
 
 
 NAMES = {}  # FMA id -> anatomical name of each source file
+CHILD = {}  # FMA id -> finer part id (a child in the anatomy.json tree)
 
 
 class Body:
     def __init__(self):
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
         NAMES.update({m.get("fma", m["file"][:-4]): m["name"] for m in manifest["models"]})
+        CHILD.update({m.get("fma", m["file"][:-4]): m["child"] for m in manifest["models"] if "child" in m})
         # float32 and one file at a time: the meshes are hundreds of MB
         raw = [(m["part"], m.get("fma", m["file"][:-4]), read_stl(MODELS / m["file"])) for m in manifest["models"]]
         lo = np.min([t.min((0, 1)) for _, _, t in raw], axis=0).astype(float)
@@ -828,7 +830,8 @@ def build_nerves(body):
 # ── Schematic bones/muscles and the ghost skin: decimated real meshes ────────
 def build_schematic(body, part_layer):
     out = {}
-    for part, _, tris in body.files:
+    for group, fma, tris in body.files:
+        part = CHILD.get(fma, group)  # one mesh per leaf; parents are the union
         v, f = decimate(tris, 0.05 if part_layer.get(part) == "muscle" and not part.startswith(("calcaneal", "iliotibial")) else 0.1)
         out.setdefault(part, []).append({"p": rnd(v.ravel()), "i": f.ravel().tolist()})
     return out

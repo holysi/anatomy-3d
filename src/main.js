@@ -18,7 +18,16 @@ let selectedPartId = null;
 let materials = null;
 let clickableMeshes = [];
 
-let meshMap = null; // partId -> Mesh[]
+let meshMap = null; // partId -> Mesh[] (a parent holds all its descendants' meshes)
+const childCount = new Map();       // partId -> number of direct children
+const expanded = new Set();         // parts whose children are shown
+
+// [root, …, id] along the part tree
+function lineage(id) {
+  const chain = [];
+  for (let p = partIndex.get(id); p; p = partIndex.get(p.group)) chain.unshift(p.id);
+  return chain;
+}
 
 // ── DOM refs ───────────────────────────────────────────────────
 const canvasWrap = document.getElementById('canvas-wrap');
@@ -47,7 +56,7 @@ const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.7, 0);
 controls.enableDamping = true;
 controls.dampingFactor = 0.06;
-controls.minDistance = 0.25;
+controls.minDistance = 0.15;
 controls.maxDistance = 6;
 controls.update();
 
@@ -77,7 +86,6 @@ scene.add(grid);
 const raycaster  = new THREE.Raycaster();
 const mouse      = new THREE.Vector2();
 let   hovered    = null;
-const origColors = new Map();
 
 const getPartInfo        = (id) => partIndex.get(id);
 const getPartLayer       = (id) => { const p = partIndex.get(id); return p ? p.layer : null; };
@@ -85,16 +93,13 @@ const getMeshes          = (id) => meshMap.get(id) || [];
 const isLayerVisible     = (layer) => layer ? activeLayerState[layer] : false;
 const isModeled          = (id) => meshMap.has(id);
 
-function highlightMeshes(partId, on) {
-  getMeshes(partId).forEach(m => {
-    if (on) {
-      if (!origColors.has(m.uuid)) origColors.set(m.uuid, m.material.emissiveIntensity);
-      m.material.emissiveIntensity = 0.85;
-    } else {
-      const orig = origColors.get(m.uuid);
-      if (orig !== undefined) m.material.emissiveIntensity = orig;
-    }
-  });
+// Hovered and selected parts glow; recomputed as a whole because a parent and
+// its child share meshes.
+function refreshHighlight() {
+  meshMap.forEach(meshes => meshes.forEach(m => { m.material.emissiveIntensity = 0.3; }));
+  for (const id of [hovered, selectedPartId]) {
+    if (id) getMeshes(id).forEach(m => { m.material.emissiveIntensity = 0.85; });
+  }
 }
 
 function pickPart(e) {
@@ -104,8 +109,10 @@ function pickPart(e) {
   raycaster.setFromCamera(mouse, camera);
   const hits = raycaster.intersectObjects(clickableMeshes);
   for (const h of hits) {
-    const id = h.object.userData.partId;
-    if (id && isLayerVisible(getPartLayer(id))) return id;
+    const leaf = h.object.userData.partId;
+    if (!leaf || !isLayerVisible(getPartLayer(leaf))) continue;
+    // the model is picked at the depth the list is currently opened to
+    return lineage(leaf).find(id => !expanded.has(id)) ?? leaf;
   }
   return null;
 }
@@ -114,15 +121,16 @@ function onMouseMove(e) {
   const id = pickPart(e);
   if (id) {
     if (id !== hovered) {
-      if (hovered && hovered !== selectedPartId) highlightMeshes(hovered, false);
       hovered = id;
-      if (id !== selectedPartId) highlightMeshes(id, true);
+      refreshHighlight();
     }
     showTooltip(e.clientX, e.clientY, getPartInfo(id));
     canvasWrap.style.cursor = 'pointer';
   } else {
-    if (hovered && hovered !== selectedPartId) highlightMeshes(hovered, false);
-    hovered = null;
+    if (hovered) {
+      hovered = null;
+      refreshHighlight();
+    }
     hideTooltip();
     canvasWrap.style.cursor = 'default';
   }
@@ -139,9 +147,11 @@ function onClick(e) {
 
 // ── Selection ──────────────────────────────────────────────────
 function selectPart(id, fromList) {
-  if (selectedPartId && selectedPartId !== hovered) highlightMeshes(selectedPartId, false);
   selectedPartId = id;
-  if (isModeled(id)) highlightMeshes(id, true);
+  refreshHighlight();
+  lineage(id).slice(0, -1).forEach(a => expanded.add(a));
+  if (fromList && childCount.has(id)) expanded.add(id);
+  filterList();
   if (!fromList) focus.restore();
   showInfoPanel(getPartInfo(id));
   syncListSelection();
@@ -153,14 +163,14 @@ function selectPart(id, fromList) {
       updateLayerButton(layer);
       applyLayerVisibility();
     }
-    if (isModeled(id)) focus.frame(getMeshes(id));
+    if (isModeled(id)) focus.frame(getMeshes(id), getPartInfo(id).view);
     else focus.restore();
   }
 }
 
 function clearSelection() {
-  if (selectedPartId) highlightMeshes(selectedPartId, false);
   selectedPartId = null;
+  refreshHighlight();
   focus.restore();
   showInfoPanelEmpty();
   syncListSelection();
@@ -311,14 +321,24 @@ function buildPartList() {
       <span class="layer-dot" style="background:${cfg.color}"></span>${cfg.label_zh} ${cfg.label_en}</div>`;
     group.forEach(p => {
       const item = document.createElement('button');
+      const kids = childCount.get(p.id);
       item.className = 'list-item';
       item.dataset.id = p.id;
       item.dataset.search = `${p.name_zh} ${p.name_en} ${p.name_la || ''}`.toLowerCase();
+      item.style.setProperty('--depth', lineage(p.id).length - 1);
       item.innerHTML = `
+        <span class="li-toggle${kids ? '' : ' leaf'}">▸</span>
         <span class="li-zh">${p.name_zh}</span>
         <span class="li-en">${p.name_en}</span>
         ${isModeled(p.id) ? '' : '<span class="li-flag">未建模</span>'}`;
-      item.addEventListener('click', () => selectPart(p.id, true));
+      item.addEventListener('click', (e) => {
+        if (kids && e.target.classList.contains('li-toggle')) { // open/close only
+          if (!expanded.delete(p.id)) expanded.add(p.id);
+          filterList();
+          return;
+        }
+        selectPart(p.id, true);
+      });
       groupEl.appendChild(item);
     });
     listEl.appendChild(groupEl);
@@ -327,14 +347,23 @@ function buildPartList() {
 
 function filterList() {
   const term = listSearchTerm.trim().toLowerCase();
+  // a search hit inside a closed branch also shows the path leading to it
+  const onPath = new Set();
+  if (term) {
+    document.querySelectorAll('.list-item').forEach(item => {
+      if (item.dataset.search.includes(term)) lineage(item.dataset.id).forEach(id => onPath.add(id));
+    });
+  }
   document.querySelectorAll('.list-group').forEach(group => {
     const layerKey = group.dataset.layer;
     const layerOn = activeLayerState[layerKey];
     let anyVisible = false;
     group.querySelectorAll('.list-item').forEach(item => {
-      const matchTerm = !term || item.dataset.search.includes(term);
+      const id = item.dataset.id;
       // When searching, show across all layers; otherwise respect layer toggle
-      const show = term ? matchTerm : (matchTerm && layerOn);
+      const show = term ? onPath.has(id)
+        : layerOn && lineage(id).slice(0, -1).every(a => expanded.has(a));
+      item.classList.toggle('open', expanded.has(id));
       item.style.display = show ? '' : 'none';
       if (show) anyVisible = true;
     });
@@ -404,6 +433,12 @@ async function init() {
   const body = new THREE.Group();
   scene.add(body);
   meshMap = buildBody(body, materials, parts, geometry);
+  // children follow their parent in anatomy.json, so walking backwards fills deepest first
+  for (const p of [...parts].reverse()) {
+    if (!p.group) continue;
+    childCount.set(p.group, (childCount.get(p.group) || 0) + 1);
+    meshMap.set(p.group, [...(meshMap.get(p.group) || []), ...(meshMap.get(p.id) || [])]);
+  }
   createGhostBody(body, geometry);
   clickableMeshes = getClickableMeshes(body);
 

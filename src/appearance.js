@@ -24,6 +24,8 @@ export function styleMaterial(mat, part) {
   } else if (part.layer === 'skeleton') {
     mat.color.set(BONE_TONE[part.region] ?? BONE_TONE.trunk);
     mat.shininess = 25;
+    // neighbouring small bones (carpals, phalanges) get slightly different tones
+    if (part.group) mat.color.offsetHSL(0, 0, (hash(part.id.replace(/_[lr]$/, '')) - 0.5) * 0.14);
   } else if (part.layer === 'muscle') {
     // neighbours get slightly different reds so their borders read; L/R match
     const base = part.id.replace(/_[lr]$/, '');
