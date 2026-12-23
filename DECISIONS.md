@@ -23,7 +23,8 @@
 
 - 原始 STL（含皮膚網格）移到本機的 `source_models/`，不進版控、不部署。之後增加模型細節要靠它們，不需要時可整個刪掉。
 - 對應表移到 `scripts/models_manifest.json`。
-- git 歷史裡仍有舊的 STL（repo 約 116 MB）；沒有改寫歷史。
+- git 歷史裡仍有舊的 STL（repo 約 116 MB 以上）；沒有改寫歷史。
+- push 前發現遠端另有 6 月的 4 個提交（新增 43 條肌肉，部位 187 → 230），已合併。那些肌肉原本在示意模式是手刻的圓柱形狀，現在改由同一批 STL 簡化產生；手刻版本仍在 git 歷史（`7f96b5f`）。`scripts/add_muscles.py` 與 `restructure_hamstrings.py` 是當時的一次性腳本（寫死另一台電腦的路徑），原樣保留。
 
 ## 需要你之後決定
 

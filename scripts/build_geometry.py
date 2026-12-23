@@ -72,7 +72,7 @@ class Body:
     def __init__(self):
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
         # float32 and one file at a time: the meshes are hundreds of MB
-        raw = [(m["part"], m["fma"], read_stl(MODELS / m["file"])) for m in manifest["models"]]
+        raw = [(m["part"], m.get("fma", m["file"][:-4]), read_stl(MODELS / m["file"])) for m in manifest["models"]]
         lo = np.min([t.min((0, 1)) for _, _, t in raw], axis=0).astype(float)
         hi = np.max([t.max((0, 1)) for _, _, t in raw], axis=0).astype(float)
         self.center = (lo + hi) / 2

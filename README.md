@@ -8,11 +8,11 @@ An interactive 3D human-anatomy learning site. Rotatable/zoomable body model wit
 
 - **3D 互動模型**：滑鼠拖曳旋轉、滾輪縮放、點擊部位查看詳情（Three.js + OrbitControls）
 - **六大圖層 filter**：🦴 骨骼・💪 肌肉・🔗 韌帶・⚙️ 關節・〰️ 經絡・⚡ 神經
-- **187 個部位**，採 Terminologia Anatomica (TA2) / FMA 命名標準，含中／英／拉丁文
+- **230 個部位**，採 Terminologia Anatomica (TA2) / FMA 命名標準，含中／英／拉丁文
 - **可搜尋部位清單**（中／英／拉丁名即時過濾）
 - **關節分類資料**：動度（不動/微動/可動）、構造（纖維/軟骨/滑液）、運動類型、關節骨
 - **經絡穴位**：十二正經 + 任督二脈，附代表穴位
-- **低面數真實模型**：骨骼與肌肉由 BodyParts3D 網格簡化而來，整站幾何資料約 11 MB
+- **低面數真實模型**：骨骼與肌肉由 BodyParts3D 網格簡化而來，整站幾何資料約 13 MB
 
 ## 技術 · Stack
 
