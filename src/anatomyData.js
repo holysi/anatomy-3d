@@ -20,3 +20,14 @@ export async function loadAnatomyData() {
   };
   return _cache;
 }
+
+// 3D shapes and the STL → scene transform (scripts/build_geometry.py).
+let _geometry = null;
+
+export function loadGeometry() {
+  _geometry ??= fetch('./data/geometry.json', { cache: 'no-cache' }).then(res => {
+    if (!res.ok) throw new Error(`Failed to load geometry.json: ${res.status}`);
+    return res.json();
+  });
+  return _geometry;
+}

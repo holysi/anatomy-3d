@@ -12,3 +12,6 @@ _*_tmp.*
 
 # Claude Code local tooling
 .claude/
+
+# BodyParts3D source meshes: build input only, never deployed
+source_models/

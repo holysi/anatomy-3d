@@ -1,8 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { loadAnatomyData } from './anatomyData.js';
+import { loadAnatomyData, loadGeometry } from './anatomyData.js';
 import { createMaterials, buildBody, createGhostBody, getClickableMeshes } from './bodyBuilder.js';
-import { loadRealModel } from './realModel.js';
 
 // ── Loaded data (populated in init) ────────────────────────────
 let parts, layers, regions;
@@ -14,36 +13,11 @@ const activeLayerState = {
   joint: false, meridian: false, nerve: false,
 };
 
-let mode = 'schematic';            // 'schematic' | 'real'
 let selectedPartId = null;
 let materials = null;
 let clickableMeshes = [];
 
-// schematic (procedural) vs real (STL) worlds
-let schematicGroup = null, realGroup = null;
-let meshMapSchematic = null, meshMapReal = new Map();
-let realReady = false;
-
-// In real mode: bones use meshMapReal, soft tissues use meshMapSchematic
-const meshMapOf = () => (mode === 'real' ? meshMapReal : meshMapSchematic);
-
-function getActiveMeshes(partId) {
-  if (mode === 'real') {
-    // Prefer real STL for any layer; fall back to schematic for non-skeleton
-    if (meshMapReal.has(partId)) return meshMapReal.get(partId);
-    if (getPartLayer(partId) !== 'skeleton') return meshMapSchematic.get(partId) || [];
-    return [];
-  }
-  return meshMapSchematic.get(partId) || [];
-}
-
-function isModeledHybrid(id) {
-  if (mode === 'real') {
-    return meshMapReal.has(id) ||
-      (getPartLayer(id) !== 'skeleton' && meshMapSchematic.has(id));
-  }
-  return meshMapSchematic.has(id);
-}
+let meshMap = null; // partId -> Mesh[]
 
 // ── DOM refs ───────────────────────────────────────────────────
 const canvasWrap = document.getElementById('canvas-wrap');
@@ -88,6 +62,9 @@ scene.add(fillLight);
 const rimLight = new THREE.DirectionalLight(0x80c0ff, 0.3);
 rimLight.position.set(0, -2, -3);
 scene.add(rimLight);
+const backLight = new THREE.DirectionalLight(0xfff0e0, 0.9); // keeps the back readable
+backLight.position.set(-1, 2, -3);
+scene.add(backLight);
 
 const grid = new THREE.GridHelper(4, 20, 0x1a2a3a, 0x111a28);
 grid.position.y = -0.42;
@@ -101,12 +78,12 @@ const origColors = new Map();
 
 const getPartInfo        = (id) => partIndex.get(id);
 const getPartLayer       = (id) => { const p = partIndex.get(id); return p ? p.layer : null; };
-const getAllMeshesForPart= (id) => getActiveMeshes(id);
+const getMeshes          = (id) => meshMap.get(id) || [];
 const isLayerVisible     = (layer) => layer ? activeLayerState[layer] : false;
-const isModeled          = (id) => isModeledHybrid(id);
+const isModeled          = (id) => meshMap.has(id);
 
 function highlightMeshes(partId, on) {
-  getAllMeshesForPart(partId).forEach(m => {
+  getMeshes(partId).forEach(m => {
     if (on) {
       if (!origColors.has(m.uuid)) origColors.set(m.uuid, m.material.emissiveIntensity);
       m.material.emissiveIntensity = 0.85;
@@ -269,34 +246,10 @@ function showInfoPanelEmpty() {
 
 // ── Layer visibility ───────────────────────────────────────────
 function applyLayerVisibility() {
-  if (mode === 'real') {
-    // Show real STL for anything that has one (any layer)
-    meshMapReal.forEach((meshes, partId) => {
-      const visible = isLayerVisible(getPartLayer(partId));
-      meshes.forEach(m => { m.visible = visible; });
-    });
-    // Show schematic only for non-skeleton parts without a real STL
-    meshMapSchematic.forEach((meshes, partId) => {
-      const layer = getPartLayer(partId);
-      const visible = layer !== 'skeleton'
-        && !meshMapReal.has(partId)
-        && isLayerVisible(layer);
-      meshes.forEach(m => { m.visible = visible; });
-    });
-    // Hide ghost body in real mode (STL bones serve as reference)
-    schematicGroup && schematicGroup.traverse(m => {
-      if (m.userData.isGhost) m.visible = false;
-    });
-  } else {
-    meshMapSchematic.forEach((meshes, partId) => {
-      const visible = isLayerVisible(getPartLayer(partId));
-      meshes.forEach(m => { m.visible = visible; });
-    });
-    // Show ghost in schematic mode
-    schematicGroup && schematicGroup.traverse(m => {
-      if (m.userData.isGhost) m.visible = true;
-    });
-  }
+  meshMap.forEach((meshes, partId) => {
+    const visible = isLayerVisible(getPartLayer(partId));
+    meshes.forEach(m => { m.visible = visible; });
+  });
   filterList();
 }
 
@@ -437,7 +390,7 @@ function animate() {
 
 // ── Init ───────────────────────────────────────────────────────
 async function init() {
-  const data = await loadAnatomyData();
+  const [data, geometry] = await Promise.all([loadAnatomyData(), loadGeometry()]);
   parts   = data.parts;
   layers  = data.layers;
   regions = data.regions;
@@ -445,99 +398,27 @@ async function init() {
 
   materials = createMaterials(layers);
 
-  // Schematic (procedural) world — built into its own group
-  schematicGroup = new THREE.Group();
-  scene.add(schematicGroup);
-  meshMapSchematic = buildBody(schematicGroup, materials, parts);
-  createGhostBody(schematicGroup);
-
-  clickableMeshes = getClickableMeshes(schematicGroup);
+  const body = new THREE.Group();
+  scene.add(body);
+  meshMap = buildBody(body, materials, parts, geometry);
+  createGhostBody(body, geometry);
+  clickableMeshes = getClickableMeshes(body);
 
   buildLayerButtons();
   buildPartList();
   wireControls();
-  wireModeToggle();
   applyLayerVisibility();
   showInfoPanelEmpty();
   updateStatLine();
 
   animate();
-
-  // Real model (STL) loads asynchronously in the background
-  loadRealModel(partIndex)
-    .then(({ group, meshMap, count }) => {
-      realGroup = group;
-      meshMapReal = meshMap;
-      realReady = true;
-      scene.add(realGroup);
-      const btn = document.querySelector('.mode-btn[data-mode="real"]');
-      if (btn) { btn.disabled = false; btn.dataset.count = count; }
-      if (mode === 'real') enterMode('real'); // in case user switched while loading
-    })
-    .catch(err => {
-      console.error('real model load failed:', err);
-      const btn = document.querySelector('.mode-btn[data-mode="real"]');
-      if (btn) { btn.disabled = true; btn.title = '真實模型載入失敗：' + err.message; }
-    });
 }
 
 function updateStatLine() {
   const statEl = document.getElementById('stat-line');
   if (!statEl) return;
   const modeledCount = parts.filter(p => isModeled(p.id)).length;
-  const label = mode === 'real' ? '骨骼 STL · 其他示意' : '示意 3D';
-  statEl.textContent = `${parts.length} 部位 · ${modeledCount} 已建模 (${label})`;
-}
-
-// ── Mode switching ─────────────────────────────────────────────
-function wireModeToggle() {
-  const realBtn = document.querySelector('.mode-btn[data-mode="real"]');
-  if (realBtn) { realBtn.disabled = true; realBtn.title = '真實模型載入中…'; }
-  document.querySelectorAll('.mode-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const target = btn.dataset.mode;
-      if (target === mode) return;
-      if (target === 'real' && !realReady) return;
-      enterMode(target);
-    });
-  });
-}
-
-function enterMode(target) {
-  if (selectedPartId) highlightMeshes(selectedPartId, false);
-  mode = target;
-
-  document.querySelectorAll('.mode-btn').forEach(b =>
-    b.classList.toggle('active', b.dataset.mode === mode));
-
-  // schematicGroup stays in scene always; real STL group only shown in real mode
-  if (schematicGroup) schematicGroup.visible = true;
-  if (realGroup)      realGroup.visible      = (mode === 'real');
-
-  // In real mode: all real STL meshes + schematic fallback for non-skeleton without real STL
-  if (mode === 'real') {
-    const realMeshes = getClickableMeshes(realGroup);
-    const schematicFallback = [];
-    meshMapSchematic.forEach((meshes, partId) => {
-      const layer = getPartLayer(partId);
-      if (layer !== 'skeleton' && !meshMapReal.has(partId)) {
-        schematicFallback.push(...meshes);
-      }
-    });
-    clickableMeshes = [...realMeshes, ...schematicFallback];
-  } else {
-    clickableMeshes = getClickableMeshes(schematicGroup);
-  }
-
-  applyLayerVisibility();
-  updateStatLine();
-  buildPartList();
-  if (selectedPartId) {
-    if (isModeled(selectedPartId) && isLayerVisible(getPartLayer(selectedPartId)))
-      highlightMeshes(selectedPartId, true);
-    showInfoPanel(getPartInfo(selectedPartId));
-    syncListSelection();
-  }
+  statEl.textContent = `${parts.length} 部位 · ${modeledCount} 已建模`;
 }
 
 init().catch(err => {

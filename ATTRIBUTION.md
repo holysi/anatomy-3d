@@ -6,14 +6,14 @@ This project incorporates and derives from the following openly-licensed anatomi
 
 ---
 
-## 3D 骨骼模型 · 3D Bone Models (`assets/models/*.stl`)
+## 3D 骨骼與肌肉模型 · 3D Bone & Muscle Models (`data/geometry.json`)
 
 > **BodyParts3D, © The Database Center for Life Science**
 > licensed under **CC Attribution-Share Alike 2.1 Japan**
 > https://creativecommons.org/licenses/by-sa/2.1/jp/
 > Source: https://lifesciencedb.jp/bp3d/ ・ https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
 
-`assets/models/` 內的 STL 檔案直接取自 BodyParts3D 資料集（以 FMA ID 命名）。檔案對應表見 [`assets/models/manifest.json`](assets/models/manifest.json)。
+[`data/geometry.json`](data/geometry.json)（簡化後的骨骼與肌肉、關節面、韌帶、經絡、神經與皮膚外廓）是由 BodyParts3D 網格（以 FMA ID 命名，含皮膚網格 FMA7163）經 [`scripts/build_geometry.py`](scripts/build_geometry.py) 衍生，沿用相同的 ShareAlike 條款。原始檔對應表見 [`scripts/models_manifest.json`](scripts/models_manifest.json)；原始 STL 不收錄於本專案。
 
 ## 部位名詞、分層與經絡資料 · Anatomical Terminology, Layering & Meridian Data (`data/anatomy.json`)
 
