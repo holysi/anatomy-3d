@@ -5,1623 +5,2201 @@
     {
       "file": "FMA52734.stl",
       "part": "frontal_bone",
-      "fma": "FMA52734"
+      "fma": "FMA52734",
+      "name": "Frontal bone"
     },
     {
       "file": "FMA52735.stl",
       "part": "occipital_bone",
-      "fma": "FMA52735"
+      "fma": "FMA52735",
+      "name": "Occipital bone"
     },
     {
       "file": "FMA52788.stl",
       "part": "parietal_bone",
-      "fma": "FMA52788"
+      "fma": "FMA52788",
+      "name": "Right parietal bone"
     },
     {
       "file": "FMA52789.stl",
       "part": "parietal_bone",
-      "fma": "FMA52789"
+      "fma": "FMA52789",
+      "name": "Left parietal bone"
     },
     {
       "file": "FMA52738.stl",
       "part": "temporal_bone",
-      "fma": "FMA52738"
+      "fma": "FMA52738",
+      "name": "Right temporal bone"
     },
     {
       "file": "FMA52739.stl",
       "part": "temporal_bone",
-      "fma": "FMA52739"
+      "fma": "FMA52739",
+      "name": "Left temporal bone"
     },
     {
       "file": "FMA52748.stl",
       "part": "mandible",
-      "fma": "FMA52748"
+      "fma": "FMA52748",
+      "name": "Mandible"
     },
     {
       "file": "FMA52749.stl",
       "part": "hyoid",
-      "fma": "FMA52749"
+      "fma": "FMA52749",
+      "name": "Hyoid bone"
     },
     {
       "file": "FMA16202.stl",
       "part": "sacrum",
-      "fma": "FMA16202"
+      "fma": "FMA16202",
+      "name": "Sacrum"
     },
     {
       "file": "FMA13323.stl",
       "part": "clavicle_l",
-      "fma": "FMA13323"
+      "fma": "FMA13323",
+      "name": "Left clavicle"
     },
     {
       "file": "FMA13322.stl",
       "part": "clavicle_r",
-      "fma": "FMA13322"
+      "fma": "FMA13322",
+      "name": "Right clavicle"
     },
     {
       "file": "FMA13396.stl",
       "part": "scapula_l",
-      "fma": "FMA13396"
+      "fma": "FMA13396",
+      "name": "Left scapula"
     },
     {
       "file": "FMA13395.stl",
       "part": "scapula_r",
-      "fma": "FMA13395"
+      "fma": "FMA13395",
+      "name": "Right scapula"
     },
     {
       "file": "FMA23131.stl",
       "part": "humerus_l",
-      "fma": "FMA23131"
+      "fma": "FMA23131",
+      "name": "Left humerus"
     },
     {
       "file": "FMA23130.stl",
       "part": "humerus_r",
-      "fma": "FMA23130"
+      "fma": "FMA23130",
+      "name": "Right humerus"
     },
     {
       "file": "FMA23465.stl",
       "part": "radius_l",
-      "fma": "FMA23465"
+      "fma": "FMA23465",
+      "name": "Left radius"
     },
     {
       "file": "FMA23464.stl",
       "part": "radius_r",
-      "fma": "FMA23464"
+      "fma": "FMA23464",
+      "name": "Right radius"
     },
     {
       "file": "FMA23468.stl",
       "part": "ulna_l",
-      "fma": "FMA23468"
+      "fma": "FMA23468",
+      "name": "Left ulna"
     },
     {
       "file": "FMA23467.stl",
       "part": "ulna_r",
-      "fma": "FMA23467"
+      "fma": "FMA23467",
+      "name": "Right ulna"
     },
     {
       "file": "FMA16587.stl",
       "part": "pelvis",
-      "fma": "FMA16587"
+      "fma": "FMA16587",
+      "name": "Left hip bone"
     },
     {
       "file": "FMA16586.stl",
       "part": "pelvis",
-      "fma": "FMA16586"
+      "fma": "FMA16586",
+      "name": "Right hip bone"
     },
     {
       "file": "FMA24475.stl",
       "part": "femur_l",
-      "fma": "FMA24475"
+      "fma": "FMA24475",
+      "name": "Left femur"
     },
     {
       "file": "FMA24474.stl",
       "part": "femur_r",
-      "fma": "FMA24474"
+      "fma": "FMA24474",
+      "name": "Right femur"
     },
     {
       "file": "FMA24487.stl",
       "part": "patella_l",
-      "fma": "FMA24487"
+      "fma": "FMA24487",
+      "name": "Left patella"
     },
     {
       "file": "FMA24486.stl",
       "part": "patella_r",
-      "fma": "FMA24486"
+      "fma": "FMA24486",
+      "name": "Right patella"
     },
     {
       "file": "FMA24478.stl",
       "part": "tibia_l",
-      "fma": "FMA24478"
+      "fma": "FMA24478",
+      "name": "Left tibia"
     },
     {
       "file": "FMA24477.stl",
       "part": "tibia_r",
-      "fma": "FMA24477"
+      "fma": "FMA24477",
+      "name": "Right tibia"
     },
     {
       "file": "FMA24481.stl",
       "part": "fibula_l",
-      "fma": "FMA24481"
+      "fma": "FMA24481",
+      "name": "Left fibula"
     },
     {
       "file": "FMA24480.stl",
       "part": "fibula_r",
-      "fma": "FMA24480"
+      "fma": "FMA24480",
+      "name": "Right fibula"
     },
     {
       "file": "FMA12519.stl",
       "part": "cervical",
-      "fma": "FMA12519"
+      "fma": "FMA12519",
+      "name": "Atlas"
     },
     {
       "file": "FMA12520.stl",
       "part": "cervical",
-      "fma": "FMA12520"
+      "fma": "FMA12520",
+      "name": "Axis"
     },
     {
       "file": "FMA12521.stl",
       "part": "cervical",
-      "fma": "FMA12521"
+      "fma": "FMA12521",
+      "name": "Third cervical vertebra"
     },
     {
       "file": "FMA12522.stl",
       "part": "cervical",
-      "fma": "FMA12522"
+      "fma": "FMA12522",
+      "name": "Fourth cervical vertebra"
     },
     {
       "file": "FMA12523.stl",
       "part": "cervical",
-      "fma": "FMA12523"
+      "fma": "FMA12523",
+      "name": "Fifth cervical vertebra"
     },
     {
       "file": "FMA12524.stl",
       "part": "cervical",
-      "fma": "FMA12524"
+      "fma": "FMA12524",
+      "name": "Sixth cervical vertebra"
     },
     {
       "file": "FMA12525.stl",
       "part": "cervical",
-      "fma": "FMA12525"
+      "fma": "FMA12525",
+      "name": "Seventh cervical vertebra"
     },
     {
       "file": "FMA9165.stl",
       "part": "thoracic",
-      "fma": "FMA9165"
+      "fma": "FMA9165",
+      "name": "First thoracic vertebra"
     },
     {
       "file": "FMA9187.stl",
       "part": "thoracic",
-      "fma": "FMA9187"
+      "fma": "FMA9187",
+      "name": "Second thoracic vertebra"
     },
     {
       "file": "FMA9209.stl",
       "part": "thoracic",
-      "fma": "FMA9209"
+      "fma": "FMA9209",
+      "name": "Third thoracic vertebra"
     },
     {
       "file": "FMA9248.stl",
       "part": "thoracic",
-      "fma": "FMA9248"
+      "fma": "FMA9248",
+      "name": "Fourth thoracic vertebra"
     },
     {
       "file": "FMA9922.stl",
       "part": "thoracic",
-      "fma": "FMA9922"
+      "fma": "FMA9922",
+      "name": "Fifth thoracic vertebra"
     },
     {
       "file": "FMA9945.stl",
       "part": "thoracic",
-      "fma": "FMA9945"
+      "fma": "FMA9945",
+      "name": "Sixth thoracic vertebra"
     },
     {
       "file": "FMA9968.stl",
       "part": "thoracic",
-      "fma": "FMA9968"
+      "fma": "FMA9968",
+      "name": "Seventh thoracic vertebra"
     },
     {
       "file": "FMA9991.stl",
       "part": "thoracic",
-      "fma": "FMA9991"
+      "fma": "FMA9991",
+      "name": "Eighth thoracic vertebra"
     },
     {
       "file": "FMA10014.stl",
       "part": "thoracic",
-      "fma": "FMA10014"
+      "fma": "FMA10014",
+      "name": "Ninth thoracic vertebra"
     },
     {
       "file": "FMA10037.stl",
       "part": "thoracic",
-      "fma": "FMA10037"
+      "fma": "FMA10037",
+      "name": "Tenth thoracic vertebra"
     },
     {
       "file": "FMA10059.stl",
       "part": "thoracic",
-      "fma": "FMA10059"
+      "fma": "FMA10059",
+      "name": "Eleventh thoracic vertebra"
     },
     {
       "file": "FMA10081.stl",
       "part": "thoracic",
-      "fma": "FMA10081"
+      "fma": "FMA10081",
+      "name": "Twelfth thoracic vertebra"
     },
     {
       "file": "FMA13072.stl",
       "part": "lumbar",
-      "fma": "FMA13072"
+      "fma": "FMA13072",
+      "name": "First lumbar vertebra"
     },
     {
       "file": "FMA13073.stl",
       "part": "lumbar",
-      "fma": "FMA13073"
+      "fma": "FMA13073",
+      "name": "Second lumbar vertebra"
     },
     {
       "file": "FMA13074.stl",
       "part": "lumbar",
-      "fma": "FMA13074"
+      "fma": "FMA13074",
+      "name": "Third lumbar vertebra"
     },
     {
       "file": "FMA13075.stl",
       "part": "lumbar",
-      "fma": "FMA13075"
+      "fma": "FMA13075",
+      "name": "Fourth lumbar vertebra"
     },
     {
       "file": "FMA13076.stl",
       "part": "lumbar",
-      "fma": "FMA13076"
+      "fma": "FMA13076",
+      "name": "Fifth lumbar vertebra"
     },
     {
       "file": "FMA7857.stl",
       "part": "ribs",
-      "fma": "FMA7857"
+      "fma": "FMA7857",
+      "name": "Right first rib"
     },
     {
       "file": "FMA7987.stl",
       "part": "ribs",
-      "fma": "FMA7987"
+      "fma": "FMA7987",
+      "name": "Left first rib"
     },
     {
       "file": "FMA7882.stl",
       "part": "ribs",
-      "fma": "FMA7882"
+      "fma": "FMA7882",
+      "name": "Right second rib"
     },
     {
       "file": "FMA8012.stl",
       "part": "ribs",
-      "fma": "FMA8012"
+      "fma": "FMA8012",
+      "name": "Left second rib"
     },
     {
       "file": "FMA7909.stl",
       "part": "ribs",
-      "fma": "FMA7909"
+      "fma": "FMA7909",
+      "name": "Right third rib"
     },
     {
       "file": "FMA8039.stl",
       "part": "ribs",
-      "fma": "FMA8039"
+      "fma": "FMA8039",
+      "name": "Left third rib"
     },
     {
       "file": "FMA7957.stl",
       "part": "ribs",
-      "fma": "FMA7957"
+      "fma": "FMA7957",
+      "name": "Right fourth rib"
     },
     {
       "file": "FMA8148.stl",
       "part": "ribs",
-      "fma": "FMA8148"
+      "fma": "FMA8148",
+      "name": "Left fourth rib"
     },
     {
       "file": "FMA8066.stl",
       "part": "ribs",
-      "fma": "FMA8066"
+      "fma": "FMA8066",
+      "name": "Right fifth rib"
     },
     {
       "file": "FMA8093.stl",
       "part": "ribs",
-      "fma": "FMA8093"
+      "fma": "FMA8093",
+      "name": "Left fifth rib"
     },
     {
       "file": "FMA8175.stl",
       "part": "ribs",
-      "fma": "FMA8175"
+      "fma": "FMA8175",
+      "name": "Right sixth rib"
     },
     {
       "file": "FMA8202.stl",
       "part": "ribs",
-      "fma": "FMA8202"
+      "fma": "FMA8202",
+      "name": "Left sixth rib"
     },
     {
       "file": "FMA8229.stl",
       "part": "ribs",
-      "fma": "FMA8229"
+      "fma": "FMA8229",
+      "name": "Right seventh rib"
     },
     {
       "file": "FMA8256.stl",
       "part": "ribs",
-      "fma": "FMA8256"
+      "fma": "FMA8256",
+      "name": "Left seventh rib"
     },
     {
       "file": "FMA8283.stl",
       "part": "ribs",
-      "fma": "FMA8283"
+      "fma": "FMA8283",
+      "name": "Right eighth rib"
     },
     {
       "file": "FMA8310.stl",
       "part": "ribs",
-      "fma": "FMA8310"
+      "fma": "FMA8310",
+      "name": "Left eighth rib"
     },
     {
       "file": "FMA8364.stl",
       "part": "ribs",
-      "fma": "FMA8364"
+      "fma": "FMA8364",
+      "name": "Right ninth rib"
     },
     {
       "file": "FMA8391.stl",
       "part": "ribs",
-      "fma": "FMA8391"
+      "fma": "FMA8391",
+      "name": "Left ninth rib"
     },
     {
       "file": "FMA8445.stl",
       "part": "ribs",
-      "fma": "FMA8445"
+      "fma": "FMA8445",
+      "name": "Right tenth rib"
     },
     {
       "file": "FMA8472.stl",
       "part": "ribs",
-      "fma": "FMA8472"
+      "fma": "FMA8472",
+      "name": "Left tenth rib"
     },
     {
       "file": "FMA8531.stl",
       "part": "ribs",
-      "fma": "FMA8531"
+      "fma": "FMA8531",
+      "name": "Right eleventh rib"
     },
     {
       "file": "FMA8532.stl",
       "part": "ribs",
-      "fma": "FMA8532"
+      "fma": "FMA8532",
+      "name": "Left eleventh rib"
     },
     {
       "file": "FMA8533.stl",
       "part": "ribs",
-      "fma": "FMA8533"
+      "fma": "FMA8533",
+      "name": "Right twelfth rib"
     },
     {
       "file": "FMA8534.stl",
       "part": "ribs",
-      "fma": "FMA8534"
+      "fma": "FMA8534",
+      "name": "Left twelfth rib"
     },
     {
       "file": "FMA52736.stl",
       "part": "sphenoid_bone",
-      "fma": "FMA52736"
+      "fma": "FMA52736",
+      "name": "Sphenoid bone"
     },
     {
       "file": "FMA52740.stl",
       "part": "ethmoid_bone",
-      "fma": "FMA52740"
+      "fma": "FMA52740",
+      "name": "Ethmoid"
     },
     {
       "file": "FMA9710.stl",
       "part": "vomer",
-      "fma": "FMA9710"
+      "fma": "FMA9710",
+      "name": "Vomer"
     },
     {
       "file": "FMA53649.stl",
       "part": "maxilla",
-      "fma": "FMA53649"
+      "fma": "FMA53649",
+      "name": "Right maxilla"
     },
     {
       "file": "FMA53650.stl",
       "part": "maxilla",
-      "fma": "FMA53650"
+      "fma": "FMA53650",
+      "name": "Left maxilla"
     },
     {
       "file": "FMA52892.stl",
       "part": "zygomatic_bone",
-      "fma": "FMA52892"
+      "fma": "FMA52892",
+      "name": "Right zygomatic bone"
     },
     {
       "file": "FMA52893.stl",
       "part": "zygomatic_bone",
-      "fma": "FMA52893"
+      "fma": "FMA52893",
+      "name": "Left zygomatic bone"
     },
     {
       "file": "FMA53647.stl",
       "part": "nasal_bone",
-      "fma": "FMA53647"
+      "fma": "FMA53647",
+      "name": "Right nasal bone"
     },
     {
       "file": "FMA53648.stl",
       "part": "nasal_bone",
-      "fma": "FMA53648"
+      "fma": "FMA53648",
+      "name": "Left nasal bone"
     },
     {
       "file": "FMA53645.stl",
       "part": "lacrimal_bone",
-      "fma": "FMA53645"
+      "fma": "FMA53645",
+      "name": "Right lacrimal bone"
     },
     {
       "file": "FMA53646.stl",
       "part": "lacrimal_bone",
-      "fma": "FMA53646"
+      "fma": "FMA53646",
+      "name": "Left lacrimal bone"
     },
     {
       "file": "FMA53655.stl",
       "part": "palatine_bone",
-      "fma": "FMA53655"
+      "fma": "FMA53655",
+      "name": "Right palatine bone"
     },
     {
       "file": "FMA53656.stl",
       "part": "palatine_bone",
-      "fma": "FMA53656"
+      "fma": "FMA53656",
+      "name": "Left palatine bone"
     },
     {
       "file": "FMA7486.stl",
       "part": "sternum",
-      "fma": "FMA7486"
+      "fma": "FMA7486",
+      "name": "Manubrium"
     },
     {
       "file": "FMA7487.stl",
       "part": "sternum",
-      "fma": "FMA7487"
+      "fma": "FMA7487",
+      "name": "Body of sternum"
     },
     {
       "file": "FMA7488.stl",
       "part": "sternum",
-      "fma": "FMA7488"
+      "fma": "FMA7488",
+      "name": "Xiphoid process"
     },
     {
       "file": "FMA24435.stl",
       "part": "carpals_r",
-      "fma": "FMA24435"
+      "fma": "FMA24435",
+      "name": "Right scaphoid"
     },
     {
       "file": "FMA24437.stl",
       "part": "carpals_r",
-      "fma": "FMA24437"
+      "fma": "FMA24437",
+      "name": "Right lunate"
     },
     {
       "file": "FMA24439.stl",
       "part": "carpals_r",
-      "fma": "FMA24439"
+      "fma": "FMA24439",
+      "name": "Right triquetral"
     },
     {
       "file": "FMA24441.stl",
       "part": "carpals_r",
-      "fma": "FMA24441"
+      "fma": "FMA24441",
+      "name": "Right pisiform"
     },
     {
       "file": "FMA24443.stl",
       "part": "carpals_r",
-      "fma": "FMA24443"
+      "fma": "FMA24443",
+      "name": "Right trapezium"
     },
     {
       "file": "FMA23725.stl",
       "part": "carpals_r",
-      "fma": "FMA23725"
+      "fma": "FMA23725",
+      "name": "Right trapezoid"
     },
     {
       "file": "FMA24446.stl",
       "part": "carpals_r",
-      "fma": "FMA24446"
+      "fma": "FMA24446",
+      "name": "Right capitate"
     },
     {
       "file": "FMA24448.stl",
       "part": "carpals_r",
-      "fma": "FMA24448"
+      "fma": "FMA24448",
+      "name": "Right hamate"
     },
     {
       "file": "FMA24436.stl",
       "part": "carpals_l",
-      "fma": "FMA24436"
+      "fma": "FMA24436",
+      "name": "Left scaphoid"
     },
     {
       "file": "FMA24438.stl",
       "part": "carpals_l",
-      "fma": "FMA24438"
+      "fma": "FMA24438",
+      "name": "Left lunate"
     },
     {
       "file": "FMA24440.stl",
       "part": "carpals_l",
-      "fma": "FMA24440"
+      "fma": "FMA24440",
+      "name": "Left triquetral"
     },
     {
       "file": "FMA24442.stl",
       "part": "carpals_l",
-      "fma": "FMA24442"
+      "fma": "FMA24442",
+      "name": "Left pisiform"
     },
     {
       "file": "FMA24444.stl",
       "part": "carpals_l",
-      "fma": "FMA24444"
+      "fma": "FMA24444",
+      "name": "Left trapezium"
     },
     {
       "file": "FMA24445.stl",
       "part": "carpals_l",
-      "fma": "FMA24445"
+      "fma": "FMA24445",
+      "name": "Left trapezoid"
     },
     {
       "file": "FMA24447.stl",
       "part": "carpals_l",
-      "fma": "FMA24447"
+      "fma": "FMA24447",
+      "name": "Left capitate"
     },
     {
       "file": "FMA24449.stl",
       "part": "carpals_l",
-      "fma": "FMA24449"
+      "fma": "FMA24449",
+      "name": "Left hamate"
     },
     {
       "file": "FMA24464.stl",
       "part": "metacarpals_r",
-      "fma": "FMA24464"
+      "fma": "FMA24464",
+      "name": "Right first metacarpal bone"
     },
     {
       "file": "FMA24466.stl",
       "part": "metacarpals_r",
-      "fma": "FMA24466"
+      "fma": "FMA24466",
+      "name": "Right second metacarpal bone"
     },
     {
       "file": "FMA24468.stl",
       "part": "metacarpals_r",
-      "fma": "FMA24468"
+      "fma": "FMA24468",
+      "name": "Right third metacarpal bone"
     },
     {
       "file": "FMA24470.stl",
       "part": "metacarpals_r",
-      "fma": "FMA24470"
+      "fma": "FMA24470",
+      "name": "Right fourth metacarpal bone"
     },
     {
       "file": "FMA24472.stl",
       "part": "metacarpals_r",
-      "fma": "FMA24472"
+      "fma": "FMA24472",
+      "name": "Right fifth metacarpal bone"
     },
     {
       "file": "FMA24465.stl",
       "part": "metacarpals_l",
-      "fma": "FMA24465"
+      "fma": "FMA24465",
+      "name": "Left first metacarpal bone"
     },
     {
       "file": "FMA24467.stl",
       "part": "metacarpals_l",
-      "fma": "FMA24467"
+      "fma": "FMA24467",
+      "name": "Left second metacarpal bone"
     },
     {
       "file": "FMA24469.stl",
       "part": "metacarpals_l",
-      "fma": "FMA24469"
+      "fma": "FMA24469",
+      "name": "Left third metacarpal bone"
     },
     {
       "file": "FMA24471.stl",
       "part": "metacarpals_l",
-      "fma": "FMA24471"
+      "fma": "FMA24471",
+      "name": "Left fourth metacarpal bone"
     },
     {
       "file": "FMA24473.stl",
       "part": "metacarpals_l",
-      "fma": "FMA24473"
+      "fma": "FMA24473",
+      "name": "Left fifth metacarpal bone"
     },
     {
       "file": "FMA24450.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24450"
+      "fma": "FMA24450",
+      "name": "Proximal phalanx of right thumb"
     },
     {
       "file": "FMA24451.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24451"
+      "fma": "FMA24451",
+      "name": "Proximal phalanx of right index finger"
     },
     {
       "file": "FMA24452.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24452"
+      "fma": "FMA24452",
+      "name": "Proximal phalanx of right middle finger"
     },
     {
       "file": "FMA24453.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24453"
+      "fma": "FMA24453",
+      "name": "Proximal phalanx of right ring finger"
     },
     {
       "file": "FMA24454.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24454"
+      "fma": "FMA24454",
+      "name": "Proximal phalanx of right little finger"
     },
     {
       "file": "FMA24455.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24455"
+      "fma": "FMA24455",
+      "name": "Middle phalanx of right index finger"
     },
     {
       "file": "FMA24456.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24456"
+      "fma": "FMA24456",
+      "name": "Middle phalanx of right middle finger"
     },
     {
       "file": "FMA24457.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24457"
+      "fma": "FMA24457",
+      "name": "Middle phalanx of right ring finger"
     },
     {
       "file": "FMA24458.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24458"
+      "fma": "FMA24458",
+      "name": "Middle phalanx of right little finger"
     },
     {
       "file": "FMA24459.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24459"
+      "fma": "FMA24459",
+      "name": "Distal phalanx of right thumb"
     },
     {
       "file": "FMA24460.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24460"
+      "fma": "FMA24460",
+      "name": "Distal phalanx of right index finger"
     },
     {
       "file": "FMA24461.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24461"
+      "fma": "FMA24461",
+      "name": "Distal phalanx of right middle finger"
     },
     {
       "file": "FMA24462.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24462"
+      "fma": "FMA24462",
+      "name": "Distal phalanx of right ring finger"
     },
     {
       "file": "FMA24463.stl",
       "part": "phalanges_hand_r",
-      "fma": "FMA24463"
+      "fma": "FMA24463",
+      "name": "Distal phalanx of right little finger"
     },
     {
       "file": "FMA23938.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23938"
+      "fma": "FMA23938",
+      "name": "Middle phalanx of left index finger"
     },
     {
       "file": "FMA23940.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23940"
+      "fma": "FMA23940",
+      "name": "Middle phalanx of left middle finger"
     },
     {
       "file": "FMA23942.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23942"
+      "fma": "FMA23942",
+      "name": "Middle phalanx of left ring finger"
     },
     {
       "file": "FMA23944.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23944"
+      "fma": "FMA23944",
+      "name": "Middle phalanx of left little finger"
     },
     {
       "file": "FMA23951.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23951"
+      "fma": "FMA23951",
+      "name": "Distal phalanx of left thumb"
     },
     {
       "file": "FMA23953.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23953"
+      "fma": "FMA23953",
+      "name": "Distal phalanx of left index finger"
     },
     {
       "file": "FMA23955.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23955"
+      "fma": "FMA23955",
+      "name": "Distal phalanx of left middle finger"
     },
     {
       "file": "FMA23957.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23957"
+      "fma": "FMA23957",
+      "name": "Distal phalanx of left ring finger"
     },
     {
       "file": "FMA23959.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA23959"
+      "fma": "FMA23959",
+      "name": "Distal phalanx of left little finger"
     },
     {
       "file": "FMA24497.stl",
       "part": "calcaneus_r",
-      "fma": "FMA24497"
+      "fma": "FMA24497",
+      "name": "Right calcaneus"
     },
     {
       "file": "FMA24498.stl",
       "part": "calcaneus_l",
-      "fma": "FMA24498"
+      "fma": "FMA24498",
+      "name": "Left calcaneus"
     },
     {
       "file": "FMA24482.stl",
       "part": "tarsals_r",
-      "fma": "FMA24482"
+      "fma": "FMA24482",
+      "name": "Right talus"
     },
     {
       "file": "FMA24500.stl",
       "part": "tarsals_r",
-      "fma": "FMA24500"
+      "fma": "FMA24500",
+      "name": "Navicular bone of right foot"
     },
     {
       "file": "FMA24521.stl",
       "part": "tarsals_r",
-      "fma": "FMA24521"
+      "fma": "FMA24521",
+      "name": "Right medial cuneiform bone"
     },
     {
       "file": "FMA24523.stl",
       "part": "tarsals_r",
-      "fma": "FMA24523"
+      "fma": "FMA24523",
+      "name": "Right intermediate cuneiform bone"
     },
     {
       "file": "FMA24525.stl",
       "part": "tarsals_r",
-      "fma": "FMA24525"
+      "fma": "FMA24525",
+      "name": "Right lateral cuneiform bone"
     },
     {
       "file": "FMA24528.stl",
       "part": "tarsals_r",
-      "fma": "FMA24528"
+      "fma": "FMA24528",
+      "name": "Right cuboid bone"
     },
     {
       "file": "FMA24483.stl",
       "part": "tarsals_l",
-      "fma": "FMA24483"
+      "fma": "FMA24483",
+      "name": "Left talus"
     },
     {
       "file": "FMA24501.stl",
       "part": "tarsals_l",
-      "fma": "FMA24501"
+      "fma": "FMA24501",
+      "name": "Navicular bone of left foot"
     },
     {
       "file": "FMA24522.stl",
       "part": "tarsals_l",
-      "fma": "FMA24522"
+      "fma": "FMA24522",
+      "name": "Left medial cuneiform bone"
     },
     {
       "file": "FMA24524.stl",
       "part": "tarsals_l",
-      "fma": "FMA24524"
+      "fma": "FMA24524",
+      "name": "Left intermediate cuneiform bone"
     },
     {
       "file": "FMA24526.stl",
       "part": "tarsals_l",
-      "fma": "FMA24526"
+      "fma": "FMA24526",
+      "name": "Left lateral cuneiform bone"
     },
     {
       "file": "FMA24529.stl",
       "part": "tarsals_l",
-      "fma": "FMA24529"
+      "fma": "FMA24529",
+      "name": "Left cuboid bone"
     },
     {
       "file": "FMA24507.stl",
       "part": "metatarsals_r",
-      "fma": "FMA24507"
+      "fma": "FMA24507",
+      "name": "Right first metatarsal bone"
     },
     {
       "file": "FMA24509.stl",
       "part": "metatarsals_r",
-      "fma": "FMA24509"
+      "fma": "FMA24509",
+      "name": "Right second metatarsal bone"
     },
     {
       "file": "FMA24511.stl",
       "part": "metatarsals_r",
-      "fma": "FMA24511"
+      "fma": "FMA24511",
+      "name": "Right third metatarsal bone"
     },
     {
       "file": "FMA24513.stl",
       "part": "metatarsals_r",
-      "fma": "FMA24513"
+      "fma": "FMA24513",
+      "name": "Right fourth metatarsal bone"
     },
     {
       "file": "FMA24515.stl",
       "part": "metatarsals_r",
-      "fma": "FMA24515"
+      "fma": "FMA24515",
+      "name": "Right fifth metatarsal bone"
     },
     {
       "file": "FMA24508.stl",
       "part": "metatarsals_l",
-      "fma": "FMA24508"
+      "fma": "FMA24508",
+      "name": "Left first metatarsal bone"
     },
     {
       "file": "FMA24510.stl",
       "part": "metatarsals_l",
-      "fma": "FMA24510"
+      "fma": "FMA24510",
+      "name": "Left second metatarsal bone"
     },
     {
       "file": "FMA24512.stl",
       "part": "metatarsals_l",
-      "fma": "FMA24512"
+      "fma": "FMA24512",
+      "name": "Left third metatarsal bone"
     },
     {
       "file": "FMA24514.stl",
       "part": "metatarsals_l",
-      "fma": "FMA24514"
+      "fma": "FMA24514",
+      "name": "Left fourth metatarsal bone"
     },
     {
       "file": "FMA24516.stl",
       "part": "metatarsals_l",
-      "fma": "FMA24516"
+      "fma": "FMA24516",
+      "name": "Left fifth metatarsal bone"
     },
     {
       "file": "FMA43253.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA43253"
+      "fma": "FMA43253",
+      "name": "Proximal phalanx of right big toe"
     },
     {
       "file": "FMA32634.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32634"
+      "fma": "FMA32634",
+      "name": "Proximal phalanx of right second toe"
     },
     {
       "file": "FMA32636.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32636"
+      "fma": "FMA32636",
+      "name": "Proximal phalanx of right third toe"
     },
     {
       "file": "FMA32638.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32638"
+      "fma": "FMA32638",
+      "name": "Proximal phalanx of right fourth toe"
     },
     {
       "file": "FMA32640.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32640"
+      "fma": "FMA32640",
+      "name": "Proximal phalanx of right little toe"
     },
     {
       "file": "FMA32642.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32642"
+      "fma": "FMA32642",
+      "name": "Middle phalanx of right second toe"
     },
     {
       "file": "FMA32644.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32644"
+      "fma": "FMA32644",
+      "name": "Middle phalanx of right third toe"
     },
     {
       "file": "FMA32646.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32646"
+      "fma": "FMA32646",
+      "name": "Middle phalanx of right fourth toe"
     },
     {
       "file": "FMA32650.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32650"
+      "fma": "FMA32650",
+      "name": "Distal phalanx of right big toe"
     },
     {
       "file": "FMA32652.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32652"
+      "fma": "FMA32652",
+      "name": "Distal phalanx of right second toe"
     },
     {
       "file": "FMA32654.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32654"
+      "fma": "FMA32654",
+      "name": "Distal phalanx of right third toe"
     },
     {
       "file": "FMA32656.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32656"
+      "fma": "FMA32656",
+      "name": "Distal phalanx of right fourth toe"
     },
     {
       "file": "FMA32658.stl",
       "part": "phalanges_foot_r",
-      "fma": "FMA32658"
+      "fma": "FMA32658",
+      "name": "Distal phalanx of right little toe"
     },
     {
       "file": "FMA43254.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA43254"
+      "fma": "FMA43254",
+      "name": "Proximal phalanx of left big toe"
     },
     {
       "file": "FMA32635.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32635"
+      "fma": "FMA32635",
+      "name": "Proximal phalanx of left second toe"
     },
     {
       "file": "FMA32637.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32637"
+      "fma": "FMA32637",
+      "name": "Proximal phalanx of left third toe"
     },
     {
       "file": "FMA32639.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32639"
+      "fma": "FMA32639",
+      "name": "Proximal phalanx of left fourth toe"
     },
     {
       "file": "FMA32641.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32641"
+      "fma": "FMA32641",
+      "name": "Proximal phalanx of left little toe"
     },
     {
       "file": "FMA32643.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32643"
+      "fma": "FMA32643",
+      "name": "Middle phalanx of left second toe"
     },
     {
       "file": "FMA32645.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32645"
+      "fma": "FMA32645",
+      "name": "Middle phalanx of left third toe"
     },
     {
       "file": "FMA32647.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32647"
+      "fma": "FMA32647",
+      "name": "Middle phalanx of left fourth toe"
     },
     {
       "file": "FMA32651.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32651"
+      "fma": "FMA32651",
+      "name": "Distal phalanx of left big toe"
     },
     {
       "file": "FMA32653.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32653"
+      "fma": "FMA32653",
+      "name": "Distal phalanx of left second toe"
     },
     {
       "file": "FMA32655.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32655"
+      "fma": "FMA32655",
+      "name": "Distal phalanx of left third toe"
     },
     {
       "file": "FMA32657.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32657"
+      "fma": "FMA32657",
+      "name": "Distal phalanx of left fourth toe"
     },
     {
       "file": "FMA32659.stl",
       "part": "phalanges_foot_l",
-      "fma": "FMA32659"
+      "fma": "FMA32659",
+      "name": "Distal phalanx of left little toe"
     },
     {
       "file": "FMA33586.stl",
       "part": "trapezius",
-      "fma": "FMA33586"
+      "fma": "FMA33586",
+      "name": "Descending part of right trapezius"
     },
     {
       "file": "FMA33584.stl",
       "part": "trapezius",
-      "fma": "FMA33584"
+      "fma": "FMA33584",
+      "name": "Transverse part of right trapezius"
     },
     {
       "file": "FMA33581.stl",
       "part": "trapezius",
-      "fma": "FMA33581"
+      "fma": "FMA33581",
+      "name": "Ascending part of right trapezius"
     },
     {
       "file": "FMA33587.stl",
       "part": "trapezius",
-      "fma": "FMA33587"
+      "fma": "FMA33587",
+      "name": "Descending part of left trapezius"
     },
     {
       "file": "FMA33585.stl",
       "part": "trapezius",
-      "fma": "FMA33585"
+      "fma": "FMA33585",
+      "name": "Transverse part of left trapezius"
     },
     {
       "file": "FMA33583.stl",
       "part": "trapezius",
-      "fma": "FMA33583"
+      "fma": "FMA33583",
+      "name": "Ascending part of left trapezius"
     },
     {
       "file": "FMA13358.stl",
       "part": "latissimus_dorsi",
-      "fma": "FMA13358"
+      "fma": "FMA13358",
+      "name": "Right latissimus dorsi"
     },
     {
       "file": "FMA13359.stl",
       "part": "latissimus_dorsi",
-      "fma": "FMA13359"
+      "fma": "FMA13359",
+      "name": "Left latissimus dorsi"
     },
     {
       "file": "FMA34690.stl",
       "part": "pec_major",
-      "fma": "FMA34690"
+      "fma": "FMA34690",
+      "name": "Clavicular part of right pectoralis major"
     },
     {
       "file": "FMA79979.stl",
       "part": "pec_major",
-      "fma": "FMA79979"
+      "fma": "FMA79979",
+      "name": "Sternocostal part of right pectoralis major"
     },
     {
       "file": "FMA45874.stl",
       "part": "pec_major",
-      "fma": "FMA45874"
+      "fma": "FMA45874",
+      "name": "Abdominal part of right pectoralis major"
     },
     {
       "file": "FMA34691.stl",
       "part": "pec_major",
-      "fma": "FMA34691"
+      "fma": "FMA34691",
+      "name": "Clavicular part of left pectoralis major"
     },
     {
       "file": "FMA79980.stl",
       "part": "pec_major",
-      "fma": "FMA79980"
+      "fma": "FMA79980",
+      "name": "Sternocostal part of left pectoralis major"
     },
     {
       "file": "FMA45875.stl",
       "part": "pec_major",
-      "fma": "FMA45875"
+      "fma": "FMA45875",
+      "name": "Abdominal part of left pectoralis major"
     },
     {
       "file": "FMA13398.stl",
       "part": "serratus_anterior",
-      "fma": "FMA13398"
+      "fma": "FMA13398",
+      "name": "Right serratus anterior"
     },
     {
       "file": "FMA13399.stl",
       "part": "serratus_anterior",
-      "fma": "FMA13399"
+      "fma": "FMA13399",
+      "name": "Left serratus anterior"
     },
     {
       "file": "FMA34680.stl",
       "part": "deltoid_r",
-      "fma": "FMA34680"
+      "fma": "FMA34680",
+      "name": "Clavicular part of right deltoid"
     },
     {
       "file": "FMA34682.stl",
       "part": "deltoid_r",
-      "fma": "FMA34682"
+      "fma": "FMA34682",
+      "name": "Acromial part of right deltoid"
     },
     {
       "file": "FMA34684.stl",
       "part": "deltoid_r",
-      "fma": "FMA34684"
+      "fma": "FMA34684",
+      "name": "Spinal part of right deltoid"
     },
     {
       "file": "FMA34681.stl",
       "part": "deltoid_l",
-      "fma": "FMA34681"
+      "fma": "FMA34681",
+      "name": "Clavicular part of left deltoid"
     },
     {
       "file": "FMA34683.stl",
       "part": "deltoid_l",
-      "fma": "FMA34683"
+      "fma": "FMA34683",
+      "name": "Acromial part of left deltoid"
     },
     {
       "file": "FMA34685.stl",
       "part": "deltoid_l",
-      "fma": "FMA34685"
+      "fma": "FMA34685",
+      "name": "Spinal part of left deltoid"
     },
     {
       "file": "FMA37686.stl",
       "part": "biceps_r",
-      "fma": "FMA37686"
+      "fma": "FMA37686",
+      "name": "Long head of right biceps brachii"
     },
     {
       "file": "FMA37684.stl",
       "part": "biceps_r",
-      "fma": "FMA37684"
+      "fma": "FMA37684",
+      "name": "Short head of right biceps brachii"
     },
     {
       "file": "FMA37687.stl",
       "part": "biceps_l",
-      "fma": "FMA37687"
+      "fma": "FMA37687",
+      "name": "Long head of left biceps brachii"
     },
     {
       "file": "FMA37685.stl",
       "part": "biceps_l",
-      "fma": "FMA37685"
+      "fma": "FMA37685",
+      "name": "Short head of left biceps brachii"
     },
     {
       "file": "FMA37699.stl",
       "part": "triceps_r",
-      "fma": "FMA37699"
+      "fma": "FMA37699",
+      "name": "Long head of right triceps brachii"
     },
     {
       "file": "FMA37697.stl",
       "part": "triceps_r",
-      "fma": "FMA37697"
+      "fma": "FMA37697",
+      "name": "Lateral head of right triceps brachii"
     },
     {
       "file": "FMA37695.stl",
       "part": "triceps_r",
-      "fma": "FMA37695"
+      "fma": "FMA37695",
+      "name": "Medial head of right triceps brachii"
     },
     {
       "file": "FMA37700.stl",
       "part": "triceps_l",
-      "fma": "FMA37700"
+      "fma": "FMA37700",
+      "name": "Long head of left triceps brachii"
     },
     {
       "file": "FMA37698.stl",
       "part": "triceps_l",
-      "fma": "FMA37698"
+      "fma": "FMA37698",
+      "name": "Lateral head of left triceps brachii"
     },
     {
       "file": "FMA37696.stl",
       "part": "triceps_l",
-      "fma": "FMA37696"
+      "fma": "FMA37696",
+      "name": "Medial head of left triceps brachii"
     },
     {
       "file": "FMA13377.stl",
       "part": "rectus_abdominis",
-      "fma": "FMA13377"
+      "fma": "FMA13377",
+      "name": "Right rectus abdominis"
     },
     {
       "file": "FMA13378.stl",
       "part": "rectus_abdominis",
-      "fma": "FMA13378"
+      "fma": "FMA13378",
+      "name": "Left rectus abdominis"
     },
     {
       "file": "FMA13336.stl",
       "part": "external_oblique",
-      "fma": "FMA13336"
+      "fma": "FMA13336",
+      "name": "Right external oblique"
     },
     {
       "file": "FMA13337.stl",
       "part": "external_oblique",
-      "fma": "FMA13337"
+      "fma": "FMA13337",
+      "name": "Left external oblique"
     },
     {
       "file": "FMA22328.stl",
       "part": "gluteus_maximus",
-      "fma": "FMA22328"
+      "fma": "FMA22328",
+      "name": "Right gluteus maximus"
     },
     {
       "file": "FMA22329.stl",
       "part": "gluteus_maximus",
-      "fma": "FMA22329"
+      "fma": "FMA22329",
+      "name": "Left gluteus maximus"
     },
     {
       "file": "FMA22330.stl",
       "part": "gluteus_medius_r",
-      "fma": "FMA22330"
+      "fma": "FMA22330",
+      "name": "Right gluteus medius"
     },
     {
       "file": "FMA22331.stl",
       "part": "gluteus_medius_l",
-      "fma": "FMA22331"
+      "fma": "FMA22331",
+      "name": "Left gluteus medius"
     },
     {
       "file": "FMA22332.stl",
       "part": "gluteus_minimus_r",
-      "fma": "FMA22332"
+      "fma": "FMA22332",
+      "name": "Right gluteus minimus"
     },
     {
       "file": "FMA22333.stl",
       "part": "gluteus_minimus_l",
-      "fma": "FMA22333"
+      "fma": "FMA22333",
+      "name": "Left gluteus minimus"
     },
     {
       "file": "FMA22425.stl",
       "part": "tensor_fasciae_latae_r",
-      "fma": "FMA22425"
+      "fma": "FMA22425",
+      "name": "Right tensor fasciae latae"
     },
     {
       "file": "FMA22426.stl",
       "part": "tensor_fasciae_latae_l",
-      "fma": "FMA22426"
+      "fma": "FMA22426",
+      "name": "Left tensor fasciae latae"
     },
     {
       "file": "FMA38928.stl",
       "part": "quadriceps_r",
-      "fma": "FMA38928"
+      "fma": "FMA38928",
+      "name": "Right rectus femoris"
     },
     {
       "file": "FMA38930.stl",
       "part": "quadriceps_r",
-      "fma": "FMA38930"
+      "fma": "FMA38930",
+      "name": "Right vastus lateralis"
     },
     {
       "file": "FMA38932.stl",
       "part": "quadriceps_r",
-      "fma": "FMA38932"
+      "fma": "FMA38932",
+      "name": "Right vastus medialis"
     },
     {
       "file": "FMA38929.stl",
       "part": "quadriceps_l",
-      "fma": "FMA38929"
+      "fma": "FMA38929",
+      "name": "Left rectus femoris"
     },
     {
       "file": "FMA38931.stl",
       "part": "quadriceps_l",
-      "fma": "FMA38931"
+      "fma": "FMA38931",
+      "name": "Left vastus lateralis"
     },
     {
       "file": "FMA38933.stl",
       "part": "quadriceps_l",
-      "fma": "FMA38933"
+      "fma": "FMA38933",
+      "name": "Left vastus medialis"
     },
     {
       "file": "FMA45888.stl",
       "part": "biceps_femoris_r",
-      "fma": "FMA45888"
+      "fma": "FMA45888",
+      "name": "Long head of right biceps femoris"
     },
     {
       "file": "FMA45891.stl",
       "part": "biceps_femoris_r",
-      "fma": "FMA45891"
+      "fma": "FMA45891",
+      "name": "Short head of right biceps femoris"
     },
     {
       "file": "FMA22358.stl",
       "part": "semitendinosus_r",
-      "fma": "FMA22358"
+      "fma": "FMA22358",
+      "name": "Right semitendinosus"
     },
     {
       "file": "FMA22448.stl",
       "part": "semimembranosus_r",
-      "fma": "FMA22448"
+      "fma": "FMA22448",
+      "name": "Right semimembranosus"
     },
     {
       "file": "FMA45889.stl",
       "part": "biceps_femoris_l",
-      "fma": "FMA45889"
+      "fma": "FMA45889",
+      "name": "Long head of left biceps femoris"
     },
     {
       "file": "FMA45892.stl",
       "part": "biceps_femoris_l",
-      "fma": "FMA45892"
+      "fma": "FMA45892",
+      "name": "Short head of left biceps femoris"
     },
     {
       "file": "FMA22359.stl",
       "part": "semitendinosus_l",
-      "fma": "FMA22359"
+      "fma": "FMA22359",
+      "name": "Left semitendinosus"
     },
     {
       "file": "FMA22449.stl",
       "part": "semimembranosus_l",
-      "fma": "FMA22449"
+      "fma": "FMA22449",
+      "name": "Left semimembranosus"
     },
     {
       "file": "FMA45957.stl",
       "part": "gastrocnemius_r",
-      "fma": "FMA45957"
+      "fma": "FMA45957",
+      "name": "Medial head of right gastrocnemius"
     },
     {
       "file": "FMA45960.stl",
       "part": "gastrocnemius_r",
-      "fma": "FMA45960"
+      "fma": "FMA45960",
+      "name": "Lateral head of right gastrocnemius"
     },
     {
       "file": "FMA45958.stl",
       "part": "gastrocnemius_l",
-      "fma": "FMA45958"
+      "fma": "FMA45958",
+      "name": "Medial head of left gastrocnemius"
     },
     {
       "file": "FMA45961.stl",
       "part": "gastrocnemius_l",
-      "fma": "FMA45961"
+      "fma": "FMA45961",
+      "name": "Lateral head of left gastrocnemius"
     },
     {
       "file": "FMA22558.stl",
       "part": "soleus_r",
-      "fma": "FMA22558"
+      "fma": "FMA22558",
+      "name": "Right soleus"
     },
     {
       "file": "FMA22559.stl",
       "part": "soleus_l",
-      "fma": "FMA22559"
+      "fma": "FMA22559",
+      "name": "Left soleus"
     },
     {
       "file": "FMA22544.stl",
       "part": "tibialis_anterior_r",
-      "fma": "FMA22544"
+      "fma": "FMA22544",
+      "name": "Right tibialis anterior"
     },
     {
       "file": "FMA22545.stl",
       "part": "tibialis_anterior_l",
-      "fma": "FMA22545"
+      "fma": "FMA22545",
+      "name": "Left tibialis anterior"
     },
     {
       "file": "FMA38486.stl",
       "part": "brachioradialis_r",
-      "fma": "FMA38486"
+      "fma": "FMA38486",
+      "name": "Right brachioradialis"
     },
     {
       "file": "FMA38487.stl",
       "part": "brachioradialis_l",
-      "fma": "FMA38487"
+      "fma": "FMA38487",
+      "name": "Left brachioradialis"
     },
     {
       "file": "FMA32544.stl",
       "part": "supraspinatus_r",
-      "fma": "FMA32544"
+      "fma": "FMA32544",
+      "name": "Right supraspinatus"
     },
     {
       "file": "FMA32545.stl",
       "part": "supraspinatus_l",
-      "fma": "FMA32545"
+      "fma": "FMA32545",
+      "name": "Left supraspinatus"
     },
     {
       "file": "FMA32547.stl",
       "part": "infraspinatus_r",
-      "fma": "FMA32547"
+      "fma": "FMA32547",
+      "name": "Right infraspinatus"
     },
     {
       "file": "FMA32548.stl",
       "part": "infraspinatus_l",
-      "fma": "FMA32548"
+      "fma": "FMA32548",
+      "name": "Left infraspinatus"
     },
     {
       "file": "FMA13414.stl",
       "part": "subscapularis_r",
-      "fma": "FMA13414"
+      "fma": "FMA13414",
+      "name": "Right subscapularis"
     },
     {
       "file": "FMA13415.stl",
       "part": "subscapularis_l",
-      "fma": "FMA13415"
+      "fma": "FMA13415",
+      "name": "Left subscapularis"
     },
     {
       "file": "FMA32551.stl",
       "part": "teres_major_r",
-      "fma": "FMA32551"
+      "fma": "FMA32551",
+      "name": "Right teres major"
     },
     {
       "file": "FMA32552.stl",
       "part": "teres_major_l",
-      "fma": "FMA32552"
+      "fma": "FMA32552",
+      "name": "Left teres major"
     },
     {
       "file": "FMA32553.stl",
       "part": "teres_minor_r",
-      "fma": "FMA32553"
+      "fma": "FMA32553",
+      "name": "Right teres minor"
     },
     {
       "file": "FMA32554.stl",
       "part": "teres_minor_l",
-      "fma": "FMA32554"
+      "fma": "FMA32554",
+      "name": "Left teres minor"
     },
     {
       "file": "FMA13381.stl",
-      "part": "rhomboid_major_r"
+      "part": "rhomboid_major_r",
+      "name": "Right rhomboid major"
     },
     {
       "file": "FMA13382.stl",
-      "part": "rhomboid_major_l"
+      "part": "rhomboid_major_l",
+      "name": "Left rhomboid major"
     },
     {
       "file": "FMA13383.stl",
-      "part": "rhomboid_minor_r"
+      "part": "rhomboid_minor_r",
+      "name": "Right rhomboid minor"
     },
     {
       "file": "FMA13384.stl",
-      "part": "rhomboid_minor_l"
+      "part": "rhomboid_minor_l",
+      "name": "Left rhomboid minor"
     },
     {
       "file": "FMA22340.stl",
-      "part": "piriformis_r"
+      "part": "piriformis_r",
+      "name": "Right piriformis"
     },
     {
       "file": "FMA22341.stl",
-      "part": "piriformis_l"
+      "part": "piriformis_l",
+      "name": "Left piriformis"
     },
     {
       "file": "FMA22324.stl",
-      "part": "obturator_internus_r"
+      "part": "obturator_internus_r",
+      "name": "Right obturator internus"
     },
     {
       "file": "FMA22325.stl",
-      "part": "obturator_internus_l"
+      "part": "obturator_internus_l",
+      "name": "Left obturator internus"
     },
     {
       "file": "FMA22338.stl",
-      "part": "quadratus_femoris_r"
+      "part": "quadratus_femoris_r",
+      "name": "Right quadratus femoris"
     },
     {
       "file": "FMA22339.stl",
-      "part": "quadratus_femoris_l"
+      "part": "quadratus_femoris_l",
+      "name": "Left quadratus femoris"
     },
     {
       "file": "FMA22322.stl",
-      "part": "iliacus_r"
+      "part": "iliacus_r",
+      "name": "Right iliacus"
     },
     {
       "file": "FMA22323.stl",
-      "part": "iliacus_l"
+      "part": "iliacus_l",
+      "name": "Left iliacus"
     },
     {
       "file": "FMA22342.stl",
-      "part": "psoas_major_r"
+      "part": "psoas_major_r",
+      "name": "Right psoas major"
     },
     {
       "file": "FMA22343.stl",
-      "part": "psoas_major_l"
+      "part": "psoas_major_l",
+      "name": "Left psoas major"
     },
     {
       "file": "FMA22354.stl",
-      "part": "sartorius_r"
+      "part": "sartorius_r",
+      "name": "Right sartorius"
     },
     {
       "file": "FMA22355.stl",
-      "part": "sartorius_l"
+      "part": "sartorius_l",
+      "name": "Left sartorius"
     },
     {
       "file": "FMA43883.stl",
-      "part": "gracilis_r"
+      "part": "gracilis_r",
+      "name": "Right gracilis"
     },
     {
       "file": "FMA43884.stl",
-      "part": "gracilis_l"
+      "part": "gracilis_l",
+      "name": "Left gracilis"
     },
     {
       "file": "FMA22450.stl",
-      "part": "pectineus_r"
+      "part": "pectineus_r",
+      "name": "Right pectineus"
     },
     {
       "file": "FMA22451.stl",
-      "part": "pectineus_l"
+      "part": "pectineus_l",
+      "name": "Left pectineus"
     },
     {
       "file": "FMA22456.stl",
-      "part": "adductor_longus_r"
+      "part": "adductor_longus_r",
+      "name": "Right adductor longus"
     },
     {
       "file": "FMA22457.stl",
-      "part": "adductor_longus_l"
+      "part": "adductor_longus_l",
+      "name": "Left adductor longus"
     },
     {
       "file": "FMA22452.stl",
-      "part": "adductor_brevis_r"
+      "part": "adductor_brevis_r",
+      "name": "Right adductor brevis"
     },
     {
       "file": "FMA22454.stl",
-      "part": "adductor_brevis_l"
+      "part": "adductor_brevis_l",
+      "name": "Left adductor brevis"
     },
     {
       "file": "FMA22459.stl",
-      "part": "adductor_magnus_r"
+      "part": "adductor_magnus_r",
+      "name": "Right adductor magnus"
     },
     {
       "file": "FMA22460.stl",
-      "part": "adductor_magnus_l"
+      "part": "adductor_magnus_l",
+      "name": "Left adductor magnus"
     },
     {
       "file": "FMA22552.stl",
-      "part": "fibularis_longus_r"
+      "part": "fibularis_longus_r",
+      "name": "Right fibularis longus"
     },
     {
       "file": "FMA22553.stl",
-      "part": "fibularis_longus_l"
+      "part": "fibularis_longus_l",
+      "name": "Left fibularis longus"
     },
     {
       "file": "FMA22554.stl",
-      "part": "fibularis_brevis_r"
+      "part": "fibularis_brevis_r",
+      "name": "Right fibularis brevis"
     },
     {
       "file": "FMA22555.stl",
-      "part": "fibularis_brevis_l"
+      "part": "fibularis_brevis_l",
+      "name": "Left fibularis brevis"
     },
     {
       "file": "FMA22591.stl",
-      "part": "popliteus_r"
+      "part": "popliteus_r",
+      "name": "Right popliteus"
     },
     {
       "file": "FMA22592.stl",
-      "part": "popliteus_l"
+      "part": "popliteus_l",
+      "name": "Left popliteus"
     },
     {
       "file": "FMA13295.stl",
-      "part": "diaphragm"
+      "part": "diaphragm",
+      "name": "Diaphragm"
     },
     {
       "file": "FMA49001.stl",
-      "part": "masseter_r"
+      "part": "masseter_r",
+      "name": "Superficial part of right masseter"
     },
     {
       "file": "FMA49002.stl",
-      "part": "masseter_l"
+      "part": "masseter_l",
+      "name": "Superficial part of left masseter"
     },
     {
       "file": "FMA49007.stl",
-      "part": "temporalis_r"
+      "part": "temporalis_r",
+      "name": "Right temporalis"
     },
     {
       "file": "FMA49008.stl",
-      "part": "temporalis_l"
+      "part": "temporalis_l",
+      "name": "Left temporalis"
     },
     {
       "file": "FMA22728.stl",
-      "part": "splenius_capitis_r"
+      "part": "splenius_capitis_r",
+      "name": "Right splenius capitis"
     },
     {
       "file": "FMA22729.stl",
-      "part": "splenius_capitis_l"
+      "part": "splenius_capitis_l",
+      "name": "Left splenius capitis"
     },
     {
       "file": "FMA65470.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA65470"
+      "fma": "FMA65470",
+      "name": "Proximal phalanx of left thumb"
     },
     {
       "file": "FMA71915.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA71915"
+      "fma": "FMA71915",
+      "name": "Proximal phalanx of left index finger"
     },
     {
       "file": "FMA71908.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA71908"
+      "fma": "FMA71908",
+      "name": "Proximal phalanx of left middle finger"
     },
     {
       "file": "FMA71916.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA71916"
+      "fma": "FMA71916",
+      "name": "Proximal phalanx of left ring finger"
     },
     {
       "file": "FMA66791.stl",
       "part": "phalanges_hand_l",
-      "fma": "FMA66791"
+      "fma": "FMA66791",
+      "name": "Proximal phalanx of left little finger"
     },
     {
       "file": "FMA13408.stl",
       "part": "sternocleidomastoid",
-      "fma": "FMA13408"
+      "fma": "FMA13408",
+      "name": "Right sternocleidomastoid"
     },
     {
       "file": "FMA13409.stl",
       "part": "sternocleidomastoid",
-      "fma": "FMA13409"
+      "fma": "FMA13409",
+      "name": "Left sternocleidomastoid"
     },
     {
       "file": "FMA38460.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38460"
+      "fma": "FMA38460",
+      "name": "Right flexor carpi radialis"
     },
     {
       "file": "FMA38617.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38617"
+      "fma": "FMA38617",
+      "name": "Humeral head of right flexor carpi ulnaris"
     },
     {
       "file": "FMA38619.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38619"
+      "fma": "FMA38619",
+      "name": "Ulnar head of right flexor carpi ulnaris"
     },
     {
       "file": "FMA38638.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38638"
+      "fma": "FMA38638",
+      "name": "Humeroulnar head of right flexor digitorum superficialis"
     },
     {
       "file": "FMA38640.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38640"
+      "fma": "FMA38640",
+      "name": "Radial head of right flexor digitorum superficialis"
     },
     {
       "file": "FMA38463.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38463"
+      "fma": "FMA38463",
+      "name": "Right palmaris longus"
     },
     {
       "file": "FMA38560.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38560"
+      "fma": "FMA38560",
+      "name": "Humeral head of right pronator teres"
     },
     {
       "file": "FMA38562.stl",
       "part": "forearm_flexors_r",
-      "fma": "FMA38562"
+      "fma": "FMA38562",
+      "name": "Ulnar head of right pronator teres"
     },
     {
       "file": "FMA38461.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38461"
+      "fma": "FMA38461",
+      "name": "Left flexor carpi radialis"
     },
     {
       "file": "FMA38618.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38618"
+      "fma": "FMA38618",
+      "name": "Humeral head of left flexor carpi ulnaris"
     },
     {
       "file": "FMA38620.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38620"
+      "fma": "FMA38620",
+      "name": "Ulnar head of left flexor carpi ulnaris"
     },
     {
       "file": "FMA38639.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38639"
+      "fma": "FMA38639",
+      "name": "Humeroulnar head of left flexor digitorum superficialis"
     },
     {
       "file": "FMA38641.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38641"
+      "fma": "FMA38641",
+      "name": "Radial head of left flexor digitorum superficialis"
     },
     {
       "file": "FMA38464.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38464"
+      "fma": "FMA38464",
+      "name": "Left palmaris longus"
     },
     {
       "file": "FMA38561.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38561"
+      "fma": "FMA38561",
+      "name": "Humeral head of left pronator teres"
     },
     {
       "file": "FMA38563.stl",
       "part": "forearm_flexors_l",
-      "fma": "FMA38563"
+      "fma": "FMA38563",
+      "name": "Ulnar head of left pronator teres"
+    },
+    {
+      "file": "FMA10458.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA10458",
+      "name": "Intervertebral disk of first thoracic vertebra"
+    },
+    {
+      "file": "FMA13495.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13495",
+      "name": "Intervertebral disk of second thoracic vertebra"
+    },
+    {
+      "file": "FMA13500.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13500",
+      "name": "Intervertebral disk of third thoracic vertebra"
+    },
+    {
+      "file": "FMA13501.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13501",
+      "name": "Intervertebral disk of fourth thoracic vertebra"
+    },
+    {
+      "file": "FMA13502.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13502",
+      "name": "Intervertebral disk of fifth thoracic vertebra"
+    },
+    {
+      "file": "FMA13503.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13503",
+      "name": "Intervertebral disk of sixth thoracic vertebra"
+    },
+    {
+      "file": "FMA13504.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13504",
+      "name": "Intervertebral disk of seventh thoracic vertebra"
+    },
+    {
+      "file": "FMA13505.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13505",
+      "name": "Intervertebral disk of eighth thoracic vertebra"
+    },
+    {
+      "file": "FMA13506.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13506",
+      "name": "Intervertebral disk of ninth thoracic vertebra"
+    },
+    {
+      "file": "FMA13507.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13507",
+      "name": "Intervertebral disk of tenth thoracic vertebra"
+    },
+    {
+      "file": "FMA13508.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13508",
+      "name": "Intervertebral disk of eleventh thoracic vertebra"
+    },
+    {
+      "file": "FMA13509.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13509",
+      "name": "Intervertebral disk of twelfth thoracic vertebra"
+    },
+    {
+      "file": "FMA13896.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13896",
+      "name": "Intervertebral disk of third cervical vertebra"
+    },
+    {
+      "file": "FMA13897.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13897",
+      "name": "Intervertebral disk of fourth cervical vertebra"
+    },
+    {
+      "file": "FMA13898.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13898",
+      "name": "Intervertebral disk of fifth cervical vertebra"
+    },
+    {
+      "file": "FMA13899.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13899",
+      "name": "Intervertebral disk of sixth cervical vertebra"
+    },
+    {
+      "file": "FMA13900.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA13900",
+      "name": "Intervertebral disk of seventh cervical vertebra"
+    },
+    {
+      "file": "FMA16033.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA16033",
+      "name": "Intervertebral disk of first lumbar vertebra"
+    },
+    {
+      "file": "FMA16034.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA16034",
+      "name": "Intervertebral disk of second lumbar vertebra"
+    },
+    {
+      "file": "FMA16035.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA16035",
+      "name": "Intervertebral disk of third lumbar vertebra"
+    },
+    {
+      "file": "FMA16036.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA16036",
+      "name": "Intervertebral disk of fourth lumbar vertebra"
+    },
+    {
+      "file": "FMA16037.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA16037",
+      "name": "Intervertebral disk of fifth lumbar vertebra"
+    },
+    {
+      "file": "FMA25058.stl",
+      "part": "intervertebral_disc",
+      "fma": "FMA25058",
+      "name": "Intervertebral disk of axis"
+    },
+    {
+      "file": "FMA7875.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA7875",
+      "name": "Right first costal cartilage"
+    },
+    {
+      "file": "FMA7886.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA7886",
+      "name": "Right second costal cartilage"
+    },
+    {
+      "file": "FMA7913.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA7913",
+      "name": "Right third costal cartilage"
+    },
+    {
+      "file": "FMA7976.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA7976",
+      "name": "Right fourth costal cartilage"
+    },
+    {
+      "file": "FMA8005.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8005",
+      "name": "Left first costal cartilage"
+    },
+    {
+      "file": "FMA8031.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8031",
+      "name": "Left second costal cartilage"
+    },
+    {
+      "file": "FMA8058.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8058",
+      "name": "Left third costal cartilage"
+    },
+    {
+      "file": "FMA8070.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8070",
+      "name": "Right fifth costal cartilage"
+    },
+    {
+      "file": "FMA8112.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8112",
+      "name": "Left fifth costal cartilage"
+    },
+    {
+      "file": "FMA8167.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8167",
+      "name": "Left fourth costal cartilage"
+    },
+    {
+      "file": "FMA8194.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8194",
+      "name": "Right sixth costal cartilage"
+    },
+    {
+      "file": "FMA8221.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8221",
+      "name": "Left sixth costal cartilage"
+    },
+    {
+      "file": "FMA8248.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8248",
+      "name": "Right seventh costal cartilage"
+    },
+    {
+      "file": "FMA8275.stl",
+      "part": "costal_cartilage",
+      "fma": "FMA8275",
+      "name": "Left seventh costal cartilage"
+    },
+    {
+      "file": "FMA264844.stl",
+      "part": "calcaneal_tendon_l",
+      "fma": "FMA264844",
+      "name": "Left calcaneal tendon"
+    },
+    {
+      "file": "FMA258847.stl",
+      "part": "calcaneal_tendon_r",
+      "fma": "FMA258847",
+      "name": "Right calcaneal tendon"
+    },
+    {
+      "file": "FMA58777.stl",
+      "part": "iliotibial_tract_l",
+      "fma": "FMA58777",
+      "name": "Left iliotibial tract"
+    },
+    {
+      "file": "FMA58776.stl",
+      "part": "iliotibial_tract_r",
+      "fma": "FMA58776",
+      "name": "Right iliotibial tract"
     }
   ]
 }

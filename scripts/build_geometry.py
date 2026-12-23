@@ -11,6 +11,7 @@ The STL files (about 470 MB, including the FMA7163 skin mesh) are only needed to
 build, and live in source_models/, which is not in git.
 """
 import argparse
+import itertools
 import json
 from pathlib import Path
 
@@ -68,9 +69,13 @@ def unit(v):
     return v / max(np.linalg.norm(v), 1e-12)
 
 
+NAMES = {}  # FMA id -> anatomical name of each source file
+
+
 class Body:
     def __init__(self):
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        NAMES.update({m.get("fma", m["file"][:-4]): m["name"] for m in manifest["models"]})
         # float32 and one file at a time: the meshes are hundreds of MB
         raw = [(m["part"], m.get("fma", m["file"][:-4]), read_stl(MODELS / m["file"])) for m in manifest["models"]]
         lo = np.min([t.min((0, 1)) for _, _, t in raw], axis=0).astype(float)
@@ -227,6 +232,89 @@ def build_joints(body):
     result = {}
     for part, pairs in out.items():
         v, f = joint_patch(body, pairs)
+        result[part] = [{"p": rnd(v.ravel()), "i": f.ravel().tolist()}]
+        print(f"  joint {part:24s} {len(f):5d} faces")
+    return result
+
+
+# ── Small joints: every pair of bones that nearly touch ───────────────────────
+def contacts(body, pairs, max_gap=0.008, region=None):
+    """Facing surfaces for each (boneA, boneB) pair closer than `max_gap`."""
+    tris = []
+    for a, b in pairs:
+        va, _, _, _ = body.mesh(a)
+        _, _, _, tb = body.mesh(b)
+        gap = tb.query(va if region is None else va[region(va)])[0]
+        if not len(gap) or gap.min() > max_gap:
+            continue  # these two do not articulate
+        d = gap.min() + 0.0025
+        tris += [near_patch(body, (a,), (b,), d, region), near_patch(body, (b,), (a,), d, region)]
+    return tris
+
+
+def build_small_joints(body):
+    def files(part, *words):
+        """FMA ids of the files of a part, optionally only those whose name has a word."""
+        ids = [f for p, f, _ in body.files if p == part]
+        return [f for f in ids if not words or any(w in NAMES[f] for w in words)]
+
+    def cross(a, b):
+        return [(x, y) for x in a for y in b]
+
+    def behind(upper):
+        v = body.mesh(upper)[0]
+        limit = v[:, 2].min() + 0.55 * np.ptp(v[:, 2])
+        return lambda pts: pts[:, 2] < limit  # articular processes, not the bodies
+
+    spine = sorted(files("cervical") + files("thoracic") + files("lumbar"),
+                   key=lambda f: -body.verts(f)[:, 1].mean())
+    spine.remove("FMA12519")  # atlanto-axial has its own entry
+    facet = []
+    for upper, lower in zip(spine, spine[1:] + files("sacrum")):
+        facet += contacts(body, [(upper, lower)], region=behind(upper))
+
+    out = {"facet_joint": facet,
+           "costovertebral": contacts(body, cross(files("ribs"), files("thoracic")), 0.007),
+           "sternocostal": contacts(body, cross(files("costal_cartilage"), files("sternum")), 0.007),
+           "interchondral": contacts(body, [
+               (a, b) for a, b in itertools.combinations(files("costal_cartilage"), 2)
+               if all(any(w in NAMES[f] for w in ("fifth", "sixth", "seventh")) for f in (a, b))], 0.012)}
+
+    skull = [f for part in ("frontal_bone", "parietal_bone", "occipital_bone", "temporal_bone", "sphenoid_bone")
+             for f in files(part)]
+    out["skull_sutures"] = contacts(body, list(itertools.combinations(skull, 2)), 0.003)
+
+    groups = {k: [] for k in ("intercarpal", "carpometacarpal", "metacarpophalangeal", "interphalangeal_hand",
+                              "subtalar", "talocalcaneonavicular", "transverse_tarsal", "tarsometatarsal",
+                              "metatarsophalangeal", "interphalangeal_foot")}
+    for s in "lr":
+        carpals, mc = files(f"carpals_{s}"), files(f"metacarpals_{s}")
+        tarsals, mt = files(f"tarsals_{s}"), files(f"metatarsals_{s}")
+        talus, nav, cuboid = (files(f"tarsals_{s}", w) for w in ("talus", "Navicular", "cuboid"))
+        calc = files(f"calcaneus_{s}")
+        groups["intercarpal"] += contacts(body, list(itertools.combinations(carpals, 2)), 0.005)
+        groups["carpometacarpal"] += contacts(body, cross(carpals, mc), 0.006)
+        for digits, meta, mp, ip in ((f"phalanges_hand_{s}", mc, "metacarpophalangeal", "interphalangeal_hand"),
+                                     (f"phalanges_foot_{s}", mt, "metatarsophalangeal", "interphalangeal_foot")):
+            prox = files(digits, "Proximal")
+            middle, distal = files(digits, "Middle"), files(digits, "Distal")
+            groups[mp] += contacts(body, cross(meta, prox))
+            groups[ip] += contacts(body, cross(prox, middle + distal) + cross(middle, distal), 0.006)
+
+        v = body.mesh(*talus)[0]
+        mid = (v[:, 2].min() + v[:, 2].max()) / 2
+        rear = lambda pts, mid=mid: pts[:, 2] < mid
+        front = lambda pts, mid=mid: pts[:, 2] >= mid
+        groups["subtalar"] += contacts(body, cross(talus, calc), region=rear)
+        groups["talocalcaneonavicular"] += contacts(body, cross(talus, calc), region=front) + \
+            contacts(body, cross(talus, nav))
+        groups["transverse_tarsal"] += contacts(body, cross(talus, nav) + cross(calc, cuboid))
+        groups["tarsometatarsal"] += contacts(body, cross(tarsals, mt), 0.006)
+    out.update(groups)
+
+    result = {}
+    for part, tris in out.items():
+        v, f = weld(np.concatenate(tris), 0.0008)
         result[part] = [{"p": rnd(v.ravel()), "i": f.ravel().tolist()}]
         print(f"  joint {part:24s} {len(f):5d} faces")
     return result
@@ -741,7 +829,7 @@ def build_nerves(body):
 def build_schematic(body, part_layer):
     out = {}
     for part, _, tris in body.files:
-        v, f = decimate(tris, 0.05 if part_layer.get(part) == "muscle" else 0.1)
+        v, f = decimate(tris, 0.05 if part_layer.get(part) == "muscle" and not part.startswith(("calcaneal", "iliotibial")) else 0.1)
         out.setdefault(part, []).append({"p": rnd(v.ravel()), "i": f.ravel().tolist()})
     return out
 
@@ -756,6 +844,7 @@ def main():
     part_layer = {p["id"]: p["layer"] for p in anatomy["parts"]}
 
     print("joints"); meshes = build_joints(body)
+    meshes.update(build_small_joints(body))
     print("schematic"); meshes.update(build_schematic(body, part_layer))
     print("ligaments"); curves = build_ligaments(body)
     print("nerves"); curves.update(build_nerves(body))

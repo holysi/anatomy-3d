@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { styleMaterial, addFibres } from './appearance.js';
 
 // Build layer materials from the layers config (loaded from anatomy.json)
 export function createMaterials(layers) {
@@ -113,11 +114,13 @@ export function buildBody(scene, materials, parts, geometry) {
     if (!partData) return;
     const mat = materials[partData.layer].clone();
     if (geo.getAttribute('color')) mat.vertexColors = true;
+    styleMaterial(mat, partData);
     // decimated meshes can have the odd flipped triangle, which would show as a hole
     if (partData.layer === 'skeleton' || partData.layer === 'muscle') mat.side = THREE.DoubleSide;
     const mesh = new THREE.Mesh(geo, mat);
     mesh.castShadow = true;
     mesh.userData.partId = id;
+    if (partData.layer === 'muscle' && !partData.color) addFibres(mesh);
     scene.add(mesh);
     if (!meshMap.has(id)) meshMap.set(id, []);
     meshMap.get(id).push(mesh);

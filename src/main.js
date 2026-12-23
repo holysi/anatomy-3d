@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { loadAnatomyData, loadGeometry } from './anatomyData.js';
+import { createFocus } from './focus.js';
 import { createMaterials, buildBody, createGhostBody, getClickableMeshes } from './bodyBuilder.js';
 
 // ── Loaded data (populated in init) ────────────────────────────
@@ -46,9 +47,11 @@ const controls = new OrbitControls(camera, renderer.domElement);
 controls.target.set(0, 0.7, 0);
 controls.enableDamping = true;
 controls.dampingFactor = 0.06;
-controls.minDistance = 0.4;
+controls.minDistance = 0.25;
 controls.maxDistance = 6;
 controls.update();
+
+const focus = createFocus(camera, controls, () => clickableMeshes);
 
 // ── Lighting ───────────────────────────────────────────────────
 scene.add(new THREE.AmbientLight(0x2a4a7a, 0.9));
@@ -139,6 +142,7 @@ function selectPart(id, fromList) {
   if (selectedPartId && selectedPartId !== hovered) highlightMeshes(selectedPartId, false);
   selectedPartId = id;
   if (isModeled(id)) highlightMeshes(id, true);
+  if (!fromList) focus.restore();
   showInfoPanel(getPartInfo(id));
   syncListSelection();
   // Ensure the part's layer is on (so a list click reveals it)
@@ -149,12 +153,15 @@ function selectPart(id, fromList) {
       updateLayerButton(layer);
       applyLayerVisibility();
     }
+    if (isModeled(id)) focus.frame(getMeshes(id));
+    else focus.restore();
   }
 }
 
 function clearSelection() {
   if (selectedPartId) highlightMeshes(selectedPartId, false);
   selectedPartId = null;
+  focus.restore();
   showInfoPanelEmpty();
   syncListSelection();
 }
@@ -311,10 +318,7 @@ function buildPartList() {
         <span class="li-zh">${p.name_zh}</span>
         <span class="li-en">${p.name_en}</span>
         ${isModeled(p.id) ? '' : '<span class="li-flag">未建模</span>'}`;
-      item.addEventListener('click', () => {
-        selectPart(p.id, true);
-        if (isModeled(p.id)) pulseHighlight(p.id);
-      });
+      item.addEventListener('click', () => selectPart(p.id, true));
       groupEl.appendChild(item);
     });
     listEl.appendChild(groupEl);
@@ -346,10 +350,6 @@ function syncListSelection() {
   if (sel) sel.scrollIntoView({ block: 'nearest' });
 }
 
-function pulseHighlight(id) {
-  highlightMeshes(id, true);
-}
-
 // ── Control buttons ────────────────────────────────────────────
 function wireControls() {
   document.getElementById('btn-all').addEventListener('click', () => {
@@ -364,6 +364,8 @@ function wireControls() {
     applyLayerVisibility();
   });
   document.getElementById('btn-reset').addEventListener('click', () => {
+    focus.cancel();
+    focus.restore();
     controls.target.set(0, 0.7, 0);
     camera.position.set(0, 0.7, 3.2);
     controls.update();
@@ -384,6 +386,7 @@ ro.observe(canvasWrap);
 // ── Render loop ────────────────────────────────────────────────
 function animate() {
   requestAnimationFrame(animate);
+  focus.update(performance.now());
   controls.update();
   renderer.render(scene, camera);
 }
